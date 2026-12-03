@@ -8,6 +8,32 @@ html[lang="ja"] :lang(ja),html[lang="en"] :lang(ja){font-family:"Hiragino Mincho
 /* Lucinda Gold hover for all links; preserve existing movement and layout. */
 a{transition:color .18s ease,transform .18s ease}
 a:hover{color:#E2D9B2}
+
+/* Shared OHLUCINDA footer */
+.brand-footer{
+  position:fixed;
+  left:0;
+  right:0;
+  bottom:24px;
+  z-index:20;
+  text-align:center;
+  font-size:12px;
+  line-height:1.4;
+  pointer-events:none;
+}
+.brand-footer a{
+  display:inline-block;
+  color:inherit;
+  text-decoration:none;
+  pointer-events:auto;
+  transition:color .18s ease,transform .18s ease;
+}
+.brand-footer a:hover{
+  color:#E2D9B2;
+  transform:translateY(3px);
+}
+.brand-footer a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
+@media(max-width:480px){.brand-footer{bottom:16px}}
 </style></head><body><header><a href="index.html">The Goldfish and the Keeper</a></header><main><h1>Cleaning the Fish Tank</h1><article><p>Kurihara the Goldfish was going to clean the fish tank.</p>
 <p>The tank was large.</p>
 <p>It was filled with water.</p>
@@ -59,4 +85,4 @@ a:hover{color:#E2D9B2}
 <p>"I see."</p>
 <p>The Keeper wrote on the record sheet:</p>
 <p><strong>Number Four: Location unconfirmed.</strong></p>
-<p>That day's work was finished.</p></article><footer><nav aria-label="Story navigation" style="display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center"><span><a href="the-village-on-the-cliff.html">← Previous</a></span><span style="text-align:center"><a href="works.html">Contents</a></span><span style="text-align:right"></span></nav></footer></main><a href="/suisou-no-souji.html" lang="ja" style="position:absolute;top:12px;right:18px;font-size:12px;color:inherit;text-decoration:none">JP</a></body></html>
+<p>That day's work was finished.</p></article><footer><nav aria-label="Story navigation" style="display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center"><span><a href="the-village-on-the-cliff.html">← Previous</a></span><span style="text-align:center"><a href="works.html">Contents</a></span><span style="text-align:right"></span></nav></footer></main><a href="/suisou-no-souji.html" lang="ja" style="position:absolute;top:12px;right:18px;font-size:12px;color:inherit;text-decoration:none">JP</a><div class="brand-footer"><a href="https://ohlucinda.com/" target="_blank" rel="noopener noreferrer">© OHLUCINDA</a></div></body></html>
