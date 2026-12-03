@@ -9,3 +9,12 @@
 - セリフは通常の短いやりとりを前提とする。長いセリフが右側へ伸びることは許容し、必要な場合は本文側で調整する。
 - 新しい立ち話ページを追加するときも、この中央配置を標準とする。
 - 日本語・英語のフォント指定はサイト共通ルールに従い、ページごとの追加指定をしない。
+
+## English version
+
+- The English version contains works only. Do not create or publish English versions of 「立ち話」.
+- The English landing page does not display a dialogue sample. It introduces the site and links to Works.
+- The English font is Adobe Caslon Pro, with Georgia and serif as fallbacks: `font-family: "adobe-caslon-pro", Georgia, serif;`.
+- The Japanese font is Hiragino Mincho ProN: `font-family: "Hiragino Mincho ProN";`.
+- These are the only two font families used on the site. Do not add page-specific font-family declarations or other fonts.
+- Keep the shared typography declarations consistent across every English page and future English works.
