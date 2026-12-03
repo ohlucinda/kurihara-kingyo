@@ -13,11 +13,11 @@ a{color:inherit;text-decoration:none}
 header a{display:inline-block;transition:transform .18s ease}
 header a:hover{transform:translateY(3px)}header a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
 main#dialogue{position:relative;align-self:center;margin:100px auto 0;width:max-content;max-width:100%;padding:0;transform:translateX(1.5em);top:12px;font-size:18px;line-height:1.65}
-.conversation p{display:grid;grid-template-columns:4em 1fr;align-items:baseline;margin:0 0 10px}.conversation b{display:inline-block;width:auto;font-size:12px;font-weight:400;color:inherit;}
+#dialogue p{display:grid;grid-template-columns:4em 1fr;align-items:baseline;margin:0 0 10px}#dialogue b{display:inline-block;width:auto;font-size:12px;font-weight:400;color:inherit}
 footer{max-width:640px;margin:40px auto 0;padding:0;text-align:center;align-self:end}
 footer a{display:inline-block;transition:transform .18s ease}
 footer a:hover{transform:translateY(3px)}footer a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
-@media(max-width:480px){body{padding:32px 18px}header{font-size:26px}main#dialogue{width:max-content;max-width:100%;transform:none;margin-top:110px}.conversation p{grid-template-columns:3.5em 1fr}footer{margin-top:40px}}
+@media(max-width:480px){body{padding:32px 18px}header{font-size:26px}main#dialogue{width:max-content;max-width:100%;transform:none;margin-top:110px}.conversation p{grid-template-columns:3.5em 1fr}#dialogue p{grid-template-columns:3.5em 1fr}footer{margin-top:40px}}
 #fish{position:absolute;left:0;top:clamp(50px,calc(50svh - 295px),230px);width:150px;animation:swim 12s linear infinite;pointer-events:none}
 #fish svg{display:block;overflow:visible;animation:bob 2s ease-in-out infinite}
 #tail{transform-origin:55px 50px;animation:wag .6s ease-in-out infinite alternate}
@@ -36,7 +36,7 @@ main#dialogue{position:relative;align-self:center;margin:100px auto 0;width:max-
  body{padding:32px 18px;font-size:14px}
  main#dialogue{width:max-content;max-width:100%;transform:none;margin-top:110px;font-size:14px}
  .conversation p{grid-template-columns:3.5em 1fr}
- .conversation b{font-size:12px}
+ .conversation b{font-size:12px}#dialogue b{font-size:12px}
  #fish{top:clamp(50px,calc(50svh - 270px),130px)}
 }
 </style>
@@ -44,14 +44,14 @@ main#dialogue{position:relative;align-self:center;margin:100px auto 0;width:max-
 <body>
 <header><a href="index.html">栗原金魚</a></header>
 <div id="fish" aria-hidden="true"><svg viewBox="0 0 150 100"><g id="tail"><path d="M58 49 Q25 8 7 20 Q27 43 13 49 Q29 59 7 81 Q37 87 58 55" fill="#e87954" stroke="#b74b36" stroke-width="1.3"/></g><path d="M55 43 Q75 11 93 29 L105 43" fill="#e87954"/><path d="M54 54 Q75 81 93 67" fill="#e87954"/><ellipse cx="88" cy="50" rx="40" ry="24" fill="#f18a59" stroke="#b74b36" stroke-width="1.2"/><path d="M83 48 Q58 59 78 66 Q92 61 83 48" fill="#ffd0a2" opacity=".8"/><path d="M101 31 Q88 50 101 69" fill="none" stroke="#c75e42" opacity=".5"/><circle cx="114" cy="44" r="5" fill="#fff4df"/><circle cx="116" cy="44" r="2.7" fill="#252525"/><path d="M126 53 q4 2 0 4" fill="none" stroke="#a94a36"/></svg></div>
-<main id="dialogue"><div class="conversation">
+<main id="dialogue">
 <p><b>飼育員</b><span>「先生、何かお祝い事ですか？」</span></p>
 <p><b>金魚</b><span>「花を買いました」</span></p>
 <p><b>飼育員</b><span>「どなたに？」</span></p>
 <p><b>金魚</b><span>「ひめに」</span></p>
 <p><b>飼育員</b><span>「先生も気が利くんですね」</span></p>
 <p><b>金魚</b><span>「原稿以外はね」</span></p>
-</div></main>
+</main>
 <footer><a href="talk.html">立ち話へ戻る</a></footer>
 </body>
 </html>
