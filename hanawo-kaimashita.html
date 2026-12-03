@@ -18,10 +18,19 @@ footer{max-width:640px;margin:40px auto 0;padding:0;text-align:center;align-self
 footer a{display:inline-block;transition:transform .18s ease}
 footer a:hover{transform:translateY(3px)}footer a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
 @media(max-width:480px){body{padding:32px 18px}header{font-size:26px}main{width:100%;max-width:420px;transform:none;margin-top:110px}.conversation p{grid-template-columns:3.5em minmax(0,1fr);white-space:normal}footer{margin-top:40px}}
+#fish{position:absolute;left:0;top:clamp(50px,calc(50svh - 295px),230px);width:150px;animation:swim 12s linear infinite;pointer-events:none}
+#fish svg{display:block;overflow:visible;animation:bob 2s ease-in-out infinite}
+#tail{transform-origin:55px 50px;animation:wag .6s ease-in-out infinite alternate}
+@keyframes swim{from{transform:translateX(-170px)}to{transform:translateX(calc(100vw + 20px))}}
+@keyframes bob{50%{transform:translateY(7px) rotate(2deg)}}
+@keyframes wag{to{transform:scaleX(.65) rotate(9deg)}}
+@media(max-width:480px){#fish{top:clamp(50px,calc(50svh - 270px),130px)}}
+@media(prefers-reduced-motion:reduce){#fish{animation:none;left:40%}#fish svg,#tail{animation:none}}
 </style>
 </head>
 <body>
 <header><a href="index.html">栗原金魚</a></header>
+<div id="fish" aria-hidden="true"><svg viewBox="0 0 150 100"><g id="tail"><path d="M58 49 Q25 8 7 20 Q27 43 13 49 Q29 59 7 81 Q37 87 58 55" fill="#e87954" stroke="#b74b36" stroke-width="1.3"/></g><path d="M55 43 Q75 11 93 29 L105 43" fill="#e87954"/><path d="M54 54 Q75 81 93 67" fill="#e87954"/><ellipse cx="88" cy="50" rx="40" ry="24" fill="#f18a59" stroke="#b74b36" stroke-width="1.2"/><path d="M83 48 Q58 59 78 66 Q92 61 83 48" fill="#ffd0a2" opacity=".8"/><path d="M101 31 Q88 50 101 69" fill="none" stroke="#c75e42" opacity=".5"/><circle cx="114" cy="44" r="5" fill="#fff4df"/><circle cx="116" cy="44" r="2.7" fill="#252525"/><path d="M126 53 q4 2 0 4" fill="none" stroke="#a94a36"/></svg></div>
 <main><div class="conversation">
 <p>飼育員　　「先生、何かお祝い事ですか？」</p>
 <p>金魚　　　「花を買いました」</p>
