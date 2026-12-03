@@ -2,12 +2,12 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://use.typekit.net/qsa5fag.css">
 <title>栗原金魚 | 立ち話</title>
 <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <style>
-body{margin:0;background:#fff8e7;color:#333;font:18px/1.65 serif;display:grid;grid-template-rows:auto 1fr auto;min-height:100svh;box-sizing:border-box;padding:clamp(32px,7vh,76px) 24px clamp(32px,7vh,76px)}
+body{margin:0;background:#fff8e7;color:#333;font-size:18px;line-height:1.65;display:grid;grid-template-rows:auto 1fr auto;min-height:100svh;box-sizing:border-box;padding:clamp(32px,7vh,76px) 24px clamp(32px,7vh,76px)}
 header{text-align:center;font-size:30px;letter-spacing:.2em;padding:0;line-height:1.4}
 a{color:inherit;text-decoration:none}
 header a{display:inline-block;transition:transform .18s ease}
@@ -28,7 +28,7 @@ footer a:hover{transform:translateY(3px)}footer a:focus-visible{outline:1px soli
 @media(max-width:480px){#fish{top:clamp(50px,calc(50svh - 270px),130px)}}
 @media(prefers-reduced-motion:reduce){#fish{animation:none;left:40%}#fish svg,#tail{animation:none}}
 /* Match the cover page's final dialogue rules exactly */
-body{font:18px/1.65 serif}
+body{font-size:18px;line-height:1.65}
 main#dialogue{position:relative;align-self:center;margin:100px auto 0;width:max-content;max-width:100%;box-sizing:border-box;padding:0;transform:translateX(1.5em);top:12px;font-size:18px;line-height:1.65}
 
 
@@ -40,6 +40,12 @@ main#dialogue{position:relative;align-self:center;margin:100px auto 0;width:max-
  #dialogue b{font-size:12px}
  #fish{top:clamp(50px,calc(50svh - 270px),130px)}
 }
+
+/* OHLUCINDA shared typography */
+html[lang="ja"] body{font-family:"Hiragino Mincho ProN"}
+html[lang="en"] body{font-family:"adobe-caslon-pro",Georgia,serif}
+html[lang="ja"] :lang(en),html[lang="en"] :lang(en){font-family:"adobe-caslon-pro",Georgia,serif}
+html[lang="ja"] :lang(ja),html[lang="en"] :lang(ja){font-family:"Hiragino Mincho ProN"}
 </style>
 </head>
 <body>
