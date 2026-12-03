@@ -28,13 +28,13 @@ footer a:hover{transform:translateY(3px)}footer a:focus-visible{outline:1px soli
 @media(prefers-reduced-motion:reduce){#fish{animation:none;left:40%}#fish svg,#tail{animation:none}}
 /* Match the cover page's final dialogue rules exactly */
 body{font:18px/1.65 serif}
-main#dialogue{position:relative;align-self:center;margin:100px auto 0;width:max-content;max-width:calc(100% - 48px);box-sizing:border-box;padding:0;transform:translateX(1.5em);top:12px;font-size:18px;line-height:1.65}
+main#dialogue{position:relative;align-self:center;margin:100px auto 0;width:max-content;max-width:100%;box-sizing:border-box;padding:0;transform:translateX(1.5em);top:12px;font-size:18px;line-height:1.65}
 .conversation p{display:grid;grid-template-columns:4em 1fr;align-items:baseline;margin:0 0 10px}
 .conversation b{display:inline-block;width:auto;font-size:12px;font-weight:400;color:inherit}
 #fish{top:clamp(50px,calc(50svh - 295px),230px)}
 @media(max-width:480px){
  body{padding:32px 18px;font-size:14px}
- main#dialogue{width:max-content;max-width:calc(100% - 36px);transform:none;margin-top:110px;font-size:14px}
+ main#dialogue{width:max-content;max-width:100%;transform:none;margin-top:110px;font-size:14px}
  .conversation p{grid-template-columns:3.5em 1fr}
  .conversation b{font-size:12px}
  #fish{top:clamp(50px,calc(50svh - 270px),130px)}
