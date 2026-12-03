@@ -40,6 +40,22 @@ main#dialogue{position:relative;align-self:center;margin:100px auto 0;width:max-
  #dialogue b{font-size:12px}
  #fish{top:clamp(50px,calc(50svh - 270px),130px)}
 }
+
+/* Fixed dialogue start position: match hanawo-kaimashita.html */
+main#dialogue{
+  width:18em;
+  max-width:none;
+  white-space:nowrap;
+}
+@media(max-width:480px){
+  main#dialogue{
+    width:18em;
+    max-width:none;
+    transform:none;
+  }
+  #dialogue p{white-space:nowrap}
+}
+
 </style>
 </head>
 <body>
