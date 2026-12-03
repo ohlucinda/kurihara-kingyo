@@ -50,6 +50,32 @@ html[lang="ja"] :lang(ja),html[lang="en"] :lang(ja){font-family:"Hiragino Mincho
 /* Lucinda Gold hover for all links; preserve existing movement and layout. */
 a{transition:color .18s ease,transform .18s ease}
 a:hover{color:#E2D9B2}
+
+/* Shared OHLUCINDA footer */
+.brand-footer{
+  position:fixed;
+  left:0;
+  right:0;
+  bottom:24px;
+  z-index:20;
+  text-align:center;
+  font-size:12px;
+  line-height:1.4;
+  pointer-events:none;
+}
+.brand-footer a{
+  display:inline-block;
+  color:inherit;
+  text-decoration:none;
+  pointer-events:auto;
+  transition:color .18s ease,transform .18s ease;
+}
+.brand-footer a:hover{
+  color:#E2D9B2;
+  transform:translateY(3px);
+}
+.brand-footer a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
+@media(max-width:480px){.brand-footer{bottom:16px}}
 </style>
 </head>
 <body>
@@ -74,5 +100,5 @@ a:hover{color:#E2D9B2}
 <p class="width-reference" aria-hidden="true"><b>金魚</b>「存在です」</p>
 </main>
 <footer><a href="talk.html">立ち話へ戻る</a></footer>
-</body>
+<div class="brand-footer"><a href="https://ohlucinda.com/" target="_blank" rel="noopener noreferrer">© OHLUCINDA</a></div></body>
 </html>
