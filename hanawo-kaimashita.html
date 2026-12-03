@@ -26,6 +26,11 @@ footer a:hover{transform:translateY(3px)}footer a:focus-visible{outline:1px soli
 @keyframes wag{to{transform:scaleX(.65) rotate(9deg)}}
 @media(max-width:480px){#fish{top:clamp(50px,calc(50svh - 270px),130px)}}
 @media(prefers-reduced-motion:reduce){#fish{animation:none;left:40%}#fish svg,#tail{animation:none}}
+/* Shared dialogue layout: cover and individual talk pages */
+main#dialogue{width:min(680px,calc(100vw - 48px));max-width:none;box-sizing:border-box;margin-left:auto;margin-right:auto;transform:translateX(1.5em);}
+.conversation p{display:grid;grid-template-columns:4em minmax(0,1fr);align-items:baseline;margin:0 0 10px;}
+.conversation b{display:inline-block;width:auto;font-size:18px;font-weight:400;color:#333;}
+@media(max-width:480px){main#dialogue{width:calc(100vw - 36px);max-width:none;transform:none;}.conversation p{grid-template-columns:3.5em minmax(0,1fr);}.conversation b{font-size:14px;}}
 </style>
 </head>
 <body>
