@@ -28,6 +28,25 @@ a:hover{color:#E2D9B2}
 /* Mobile and tablet link underlines */
 @media (max-width: 768px){.brand-footer a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}}
 body{min-height:100vh;display:flex;flex-direction:column}main{flex:1 0 auto}
+
+/* Shared OHLUCINDA footer: match the cover page exactly */
+.brand-footer{
+  position:static;left:auto;right:auto;bottom:auto;z-index:auto;
+  display:flex;justify-content:center;text-align:center;
+  margin:40px 0 0;transform:translateY(-2px);pointer-events:auto;
+}
+.brand-footer a.brand-link{
+  display:flex;flex-direction:column;align-items:center;gap:4px;
+  color:inherit;text-decoration:none;pointer-events:auto;
+  transition:color .18s ease,transform .18s ease;
+}
+.brand-footer .brand-name{font-size:16px;line-height:1.4;letter-spacing:.06em}
+.brand-footer .brand-url{font-size:14px;line-height:1.4}
+.brand-footer a.brand-link:hover{color:#E2D9B2;transform:translateY(3px)}
+.brand-footer a.brand-link:focus-visible{outline:1px solid currentColor;outline-offset:6px}
+@media(max-width:480px){.brand-footer{margin-bottom:0}}
+body{padding-bottom:clamp(32px,7vh,76px)}
+
 </style></head><body><header><a href="index.html">The Goldfish and the Keeper</a></header><main><h1>Cleaning the Fish Tank</h1><article><p>Kurihara the Goldfish was going to clean the fish tank.</p>
 <p>The tank was large.</p>
 <p>It was filled with water.</p>
@@ -79,4 +98,4 @@ body{min-height:100vh;display:flex;flex-direction:column}main{flex:1 0 auto}
 <p>"I see."</p>
 <p>The Keeper wrote on the record sheet:</p>
 <p><strong>Number Four: Location unconfirmed.</strong></p>
-<p>That day's work was finished.</p></article><footer><nav aria-label="Story navigation" style="display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center"><span><a href="the-village-on-the-cliff.html">← Previous</a></span><span style="text-align:center"><a href="works.html">Contents</a></span><span style="text-align:right"></span></nav></footer></main><a href="/suisou-no-souji.html" lang="ja" style="position:absolute;top:12px;right:18px;font-size:12px;color:inherit;text-decoration:none">JP</a><div class="brand-footer"><a href="https://ohlucinda.com/" target="_blank" rel="noopener noreferrer">© OHLUCINDA</a></div></body></html>
+<p>That day's work was finished.</p></article><footer><nav aria-label="Story navigation" style="display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center"><span><a href="the-village-on-the-cliff.html">← Previous</a></span><span style="text-align:center"><a href="works.html">Contents</a></span><span style="text-align:right"></span></nav></footer></main><a href="/suisou-no-souji.html" lang="ja" style="position:absolute;top:12px;right:18px;font-size:12px;color:inherit;text-decoration:none">JP</a><div class="brand-footer"><a class="brand-link" href="https://ohlucinda.com/" target="_blank" rel="noopener noreferrer"><span class="brand-name">© OHLUCINDA</span><span class="brand-url">ohlucinda.com</span></a></div></body></html>
