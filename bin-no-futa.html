@@ -69,6 +69,22 @@ html[lang="ja"] :lang(ja),html[lang="en"] :lang(ja){font-family:"Hiragino Mincho
     margin-top:110px;
   }
 }
+
+/* Dialogue layout rule: center each page's own text block in the viewport. */
+main#dialogue{
+  position:absolute;
+  left:50%;
+  top:50%;
+  width:max-content;
+  max-width:calc(100vw - 48px);
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  transform:translate(-50%,-50%);
+}
+@media(max-width:480px){
+  main#dialogue{max-width:calc(100vw - 36px)}
+}
 </style>
 </head>
 <body>
@@ -85,16 +101,6 @@ html[lang="ja"] :lang(ja),html[lang="en"] :lang(ja){font-family:"Hiragino Mincho
 <p><b>金魚</b>「ちょっと待って」</p>
 <p><b>飼育員</b>「どうしました？」</p>
 <p><b>金魚</b>「もう一度回してみるね」</p>
-<p class="width-reference" aria-hidden="true"><b>飼育員</b>「先生、風が強いですね」</p>
-<p class="width-reference" aria-hidden="true"><b>金魚</b>「そうですね」</p>
-<p class="width-reference" aria-hidden="true"><b>飼育員</b>「飛ばされそうです」</p>
-<p class="width-reference" aria-hidden="true"><b>金魚</b>「何がですか？」</p>
-<p class="width-reference" aria-hidden="true"><b>飼育員</b>「私です」</p>
-<p class="width-reference" aria-hidden="true"><b>金魚</b>「気をつけてください」</p>
-<p class="width-reference" aria-hidden="true"><b>飼育員</b>「先生は飛ばされないんですか？」</p>
-<p class="width-reference" aria-hidden="true"><b>金魚</b>「私は重いので」</p>
-<p class="width-reference" aria-hidden="true"><b>飼育員</b>「体重ですか？」</p>
-<p class="width-reference" aria-hidden="true"><b>金魚</b>「存在です」</p>
 </main>
 <footer><a href="talk.html">立ち話へ戻る</a></footer>
 </body>
