@@ -12,8 +12,8 @@
 
 ## English version
 
-- The English version contains works only. Do not create or publish English versions of 「立ち話」.
-- The English landing page does not display a dialogue sample. It introduces the site and links to Works.
+- The English version contains the English versions of the literary works only. Do not create or publish English versions of the Japanese 「立ち話」 pages.
+- Keep the existing dialogue/sample on the English top page. It serves a different purpose from the 「立ち話」 series and must not be removed or treated as one of those pages.
 - The English font is Adobe Caslon Pro, with Georgia and serif as fallbacks: `font-family: "adobe-caslon-pro", Georgia, serif;`.
 - The Japanese font is Hiragino Mincho ProN: `font-family: "Hiragino Mincho ProN";`.
 - These are the only two font families used on the site. Do not add page-specific font-family declarations or other fonts.
