@@ -10,17 +10,7 @@ a{transition:color .18s ease,transform .18s ease}
 a:hover{color:#E2D9B2}
 
 /* Shared OHLUCINDA footer */
-.brand-footer{
-  position:fixed;
-  left:0;
-  right:0;
-  bottom:24px;
-  z-index:20;
-  text-align:center;
-  font-size:12px;
-  line-height:1.4;
-  pointer-events:none;
-}
+.brand-footer{position:static;left:auto;right:auto;bottom:auto;z-index:auto;text-align:center;font-size:12px;line-height:1.4;margin:40px 0 24px;pointer-events:auto}
 .brand-footer a{
   display:inline-block;
   color:inherit;
@@ -33,10 +23,11 @@ a:hover{color:#E2D9B2}
   transform:translateY(3px);
 }
 .brand-footer a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
-@media(max-width:480px){.brand-footer{bottom:16px}}
+@media(max-width:480px){.brand-footer{margin-bottom:16px}}
 
 /* Mobile and tablet link underlines */
 @media (max-width: 768px){.brand-footer a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}}
+body{min-height:100vh;display:flex;flex-direction:column}main{flex:1 0 auto}
 </style></head><body><header><a href="index.html">The Goldfish and the Keeper</a></header><main><h1>Cleaning the Fish Tank</h1><article><p>Kurihara the Goldfish was going to clean the fish tank.</p>
 <p>The tank was large.</p>
 <p>It was filled with water.</p>
