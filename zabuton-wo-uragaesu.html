@@ -49,12 +49,13 @@ html[lang="en"] body{font-family:"adobe-caslon-pro",Georgia,serif}
 html[lang="ja"] :lang(en),html[lang="en"] :lang(en){font-family:"adobe-caslon-pro",Georgia,serif}
 html[lang="ja"] :lang(ja),html[lang="en"] :lang(ja){font-family:"Hiragino Mincho ProN"}
 
-/* Match the successful "花を買いました" dialogue positioning exactly. */
+/* Fixed dialogue block width keeps its left edge independent of line length. */
 @media(min-width:481px){
   main#dialogue{
     margin:100px auto 0;
-    width:max-content;
-    max-width:100%;
+    width:420px;
+    max-width:none;
+    box-sizing:border-box;
     padding:0;
     transform:translateX(1.5em);
     top:12px;
