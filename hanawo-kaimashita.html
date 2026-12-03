@@ -12,12 +12,12 @@ header{text-align:center;font-size:30px;letter-spacing:.2em;padding:0;line-heigh
 a{color:inherit;text-decoration:none}
 header a{display:inline-block;transition:transform .18s ease}
 header a:hover{transform:translateY(3px)}header a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
-main{max-width:640px;margin:100px auto 0;padding:0;align-self:center;position:relative;top:12px;width:max-content;max-width:100%;transform:translateX(1.5em)}
-.conversation p{display:grid;grid-template-columns:4em 1fr;align-items:baseline;margin:0 0 10px;white-space:pre-wrap}
+main{width:420px;max-width:calc(100% - 48px);margin:100px auto 0;padding:0;align-self:center;position:relative;top:12px;transform:translateX(1.5em)}
+.conversation p{display:grid;grid-template-columns:4em minmax(0,1fr);align-items:baseline;margin:0 0 10px;white-space:nowrap}
 footer{max-width:640px;margin:40px auto 0;padding:0;text-align:center;align-self:end}
 footer a{display:inline-block;transition:transform .18s ease}
 footer a:hover{transform:translateY(3px)}footer a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
-@media(max-width:480px){body{padding:32px 18px}header{font-size:26px}main{transform:none;margin-top:110px}.conversation p{grid-template-columns:3.5em 1fr}footer{margin-top:40px}}
+@media(max-width:480px){body{padding:32px 18px}header{font-size:26px}main{width:100%;max-width:420px;transform:none;margin-top:110px}.conversation p{grid-template-columns:3.5em minmax(0,1fr);white-space:normal}footer{margin-top:40px}}
 </style>
 </head>
 <body>
