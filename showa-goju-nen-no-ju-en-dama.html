@@ -48,6 +48,24 @@ html[lang="ja"] body{font-family:"Hiragino Mincho ProN"}
 html[lang="en"] body{font-family:"adobe-caslon-pro",Georgia,serif}
 html[lang="ja"] :lang(en),html[lang="en"] :lang(en){font-family:"adobe-caslon-pro",Georgia,serif}
 html[lang="ja"] :lang(ja),html[lang="en"] :lang(ja){font-family:"Hiragino Mincho ProN"}
+
+/* Fixed dialogue start: match the cover and "花を買いました". */
+@media(min-width:481px){
+  main#dialogue{
+    margin-left:calc(50% - 101px);
+    margin-right:0;
+    transform:none;
+  }
+}
+@media(max-width:480px){
+  main#dialogue{
+    width:18em;
+    max-width:100%;
+    margin-left:auto;
+    margin-right:auto;
+    transform:none;
+  }
+}
 </style>
 </head>
 <body>
