@@ -123,6 +123,21 @@ body>footer{margin-top:auto!important;align-self:center}
 body>.brand-footer{margin-top:40px!important;margin-bottom:0!important;transform:translateY(-2px)}
 body>footer .brand-footer{margin-top:40px!important;margin-bottom:0!important;transform:translateY(-2px)}
 
+
+/* Return link follows the end of this page's dialogue without affecting its placement. */
+#dialogue .return-link{
+  position:absolute;
+  top:100%;
+  left:0;
+  right:0;
+  margin:24px 0 0;
+  text-align:center;
+  font-size:15px;
+  line-height:1.5;
+  white-space:nowrap;
+}
+#dialogue .return-link a{display:inline-block}
+@media(max-width:480px){#dialogue .return-link{font-size:14px;margin-top:22px}}
 </style>
 </head>
 <body>
@@ -137,7 +152,8 @@ body>footer .brand-footer{margin-top:40px!important;margin-bottom:0!important;tr
 <p><b>金魚</b>「どう？」</p>
 <p><b>飼育員</b>「さっきと同じですね」</p>
 <p><b>金魚</b>「そっちは裏返す前に座ってないよ」</p>
+<p class="return-link"><a href="talk.html">立ち話へ戻る</a></p>
 </main>
-<footer><a href="talk.html">立ち話へ戻る</a></footer>
+
 <div class="brand-footer"><a class="brand-link" href="https://ohlucinda.com/" target="_blank" rel="noopener noreferrer"><span class="brand-name">© OHLUCINDA</span><span class="brand-url">ohlucinda.com</span></a></div></body>
 </html>
