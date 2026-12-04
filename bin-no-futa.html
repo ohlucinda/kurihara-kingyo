@@ -128,6 +128,21 @@ body{min-height:100vh;display:flex;flex-direction:column}main{flex:1 0 auto}
 @media(max-width:480px){.brand-footer{margin-bottom:0}}
 body{padding-bottom:clamp(32px,7vh,76px)}
 
+
+/* Consistent page-height and footer alignment */
+html{min-height:100%}
+body{
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+  box-sizing:border-box;
+}
+body>main{flex:1 0 auto}
+body>.brand-footer{margin-top:auto!important;margin-bottom:0!important}
+body>footer{margin-top:auto}
+body>footer .brand-footer{margin-top:40px!important;margin-bottom:0!important}
+
 </style>
 </head>
 <body>
