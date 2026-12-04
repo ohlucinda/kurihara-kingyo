@@ -32,6 +32,22 @@ a:hover{color:#E2D9B2}
 /* Desktop: bring Read closer to the dialogue without changing the footer. */
 @media(min-width:769px){#sections{position:relative;top:-140px}}
 
+/* iPhone cover refinements: lower title and fish, enlarge language switch target. */
+@media(max-width:480px){
+  body{padding-top:56px}
+  #fish{top:clamp(74px,calc(50svh - 246px),154px)}
+  a[lang="ja"]{
+    top:calc(env(safe-area-inset-top,0px) + 12px)!important;
+    right:14px!important;
+    width:44px;height:44px;
+    box-sizing:border-box;
+    display:flex;align-items:center;justify-content:center;
+    font-size:14px!important;
+    z-index:10;
+    touch-action:manipulation;
+  }
+}
+
 /* Mobile English cover: keep Read in normal flow below the dialogue. */
 @media(max-width:768px){
   #sections{top:0!important;margin-top:90px!important;transform:translateY(-30px)!important}
