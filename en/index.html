@@ -1,10 +1,10 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://use.typekit.net/qsa5fag.css"><title>The Goldfish and the Keeper</title><link rel="icon" href="/images/favicon.ico" type="image/x-icon"><link rel="apple-touch-icon" href="/images/apple-touch-icon.png"><style>body{margin:0;background:#fff8e7;color:#333;font-size:14px;overflow:hidden}h1{position:absolute;top:24px;left:28px;font-size:14px;font-weight:400;letter-spacing:.2em}#fish{position:absolute;top:46%;left:0;width:150px;animation:swim 12s linear infinite}svg{overflow:visible;animation:bob 2s ease-in-out infinite}#tail{transform-origin:55px 50px;animation:wag .6s ease-in-out infinite alternate}@keyframes swim{from{transform:translateX(-170px)}to{transform:translateX(calc(100vw + 20px))}}@keyframes bob{50%{transform:translateY(7px) rotate(2deg)}}@keyframes wag{to{transform:scaleX(.65) rotate(9deg)}}button{position:absolute;bottom:30px;right:28px;border:0;background:none;color:#777;cursor:pointer;font:inherit}@media(prefers-reduced-motion:reduce){#fish{animation:none;left:40%}svg,#tail{animation:none}}body{overflow-x:hidden;overflow-y:auto;min-height:100svh}#fish{top:85px}#dialogue{max-width:420px;margin:210px auto 90px;padding:0 24px;line-height:1.8}#dialogue p{margin:0 0 14px}#dialogue b{font-weight:400;color:inherit;font-size:12px;display:block}button{position:fixed;background:white;padding:8px}#fish{top:clamp(100px,25vh,230px)}#dialogue{width:max-content;max-width:calc(100% - 48px);box-sizing:border-box;margin:clamp(230px,40vh,360px) auto 80px;padding:0;font-size:16px;line-height:1.65}#dialogue p{margin-bottom:10px}#dialogue b{display:inline-block;width:4em;font-size:12px;vertical-align:baseline} @media(max-width:480px){#dialogue{font-size:14px;margin-top:230px}#fish{top:100px}#dialogue b{width:3.5em}}#dialogue{margin-top:clamp(270px,45vh,420px)}@media(max-width:480px){#dialogue{margin-top:260px}}#fish{top:max(90px,calc(50svh - 245px))}#dialogue{margin-top:max(210px,calc(50svh - 125px))}@media(max-width:480px){#fish{top:max(65px,calc(50svh - 245px))}#dialogue{margin-top:max(180px,calc(50svh - 125px))}}#sections{display:flex;justify-content:center;gap:64px;margin:0 auto;font-size:20px;padding:0 24px 36px;position:relative;width:max-content}#dialogue{margin-bottom:0}body{display:flex;flex-direction:column}#sections{margin-top:auto;padding-top:80px}@media(max-width:480px){#sections{font-size:18px;gap:48px;padding-top:64px;padding-bottom:32px}}#sections a{color:#333;text-decoration:none}#sections a:hover{text-decoration:underline}h1{left:0;right:0;text-align:center;font-size:24px;margin:0;top:32px}#sections{margin-top:clamp(64px,9vh,110px);padding-top:0;padding-bottom:48px}@media(max-width:480px){#sections{margin-top:64px;padding-top:0;padding-bottom:40px}}h1{position:relative;top:auto;left:auto;right:auto;margin:0;padding-top:clamp(42px,8vh,90px);font-size:30px}#fish{top:clamp(120px,22vh,240px)}#dialogue{margin-top:clamp(145px,23vh,250px);font-size:18px;line-height:1.65}#sections{margin-top:clamp(48px,7vh,80px);padding-bottom:48px}@media(max-width:480px){h1{font-size:26px;padding-top:36px}#fish{top:105px}#dialogue{margin-top:135px;font-size:14px}#sections{margin-top:48px}}body{display:grid;grid-template-rows:auto 1fr auto;min-height:100svh;box-sizing:border-box;padding:clamp(32px,7vh,76px) 24px clamp(32px,7vh,76px)}h1{padding:0;line-height:1.4}#dialogue{position:relative;align-self:center;margin:100px auto 0;width:max-content;max-width:100%;padding:0;transform:translateX(1.5em)}#dialogue p{display:grid;grid-template-columns:4em 1fr;align-items:baseline;margin:0 0 10px}#dialogue b{width:auto}#fish{top:clamp(100px,calc(50svh - 245px),280px)}#sections{margin:40px auto 0;padding:0;align-self:end}@media(max-width:480px){body{padding:32px 18px}#dialogue{transform:none;margin-top:110px}#dialogue p{grid-template-columns:3.5em 1fr}#fish{top:clamp(90px,calc(50svh - 220px),180px)}#sections{margin-top:40px;padding:0}}#fish{top:clamp(50px,calc(50svh - 295px),230px)}@media(max-width:480px){#fish{top:clamp(50px,calc(50svh - 270px),130px)}}a:hover,#sections a:hover{ text-decoration:none }#sections a,footer a{display:inline-block;transition:transform .18s ease}#sections a:hover,footer a:hover{transform:translateY(3px);text-decoration:none}#sections a{width:3em;text-align:center;flex:none}#dialogue{top:12px}#dialogue p{grid-template-columns:5em 1fr}#dialogue{transform:none}h1{letter-spacing:.04em}#sections a{width:auto}
-/* English cover: place Read at the same visual level as the Japanese cover. */
-#sections{position:relative;top:-180px}
+/* English cover: keep Read in normal document flow, after the dialogue. */
+#sections{position:static;top:auto;margin-top:48px}
 /* OHLUCINDA shared typography */
 html[lang="ja"] body{font-family:"Hiragino Mincho ProN"}
-html[lang="en"] body{font-family:"adobe-caslon-pro",Georgia,serif}
-html[lang="ja"] :lang(en),html[lang="en"] :lang(en){font-family:"adobe-caslon-pro",Georgia,serif}
+html[lang="en"] body{font-family:"adobe-caslon-pro"}
+html[lang="ja"] :lang(en),html[lang="en"] :lang(en){font-family:"adobe-caslon-pro"}
 html[lang="ja"] :lang(ja),html[lang="en"] :lang(ja){font-family:"Hiragino Mincho ProN"}
 
 /* Lucinda Gold hover for all links; preserve existing movement and layout. */
@@ -27,6 +27,31 @@ a:hover{color:#E2D9B2}
 }
 .brand-footer a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
 @media(max-width:480px){.brand-footer{margin-bottom:16px}}
+
+
+/* Desktop: bring Read closer to the dialogue without changing the footer. */
+@media(min-width:769px){#sections{position:relative;top:-140px}}
+
+/* iPhone cover refinements: lower title and fish, enlarge language switch target. */
+@media(max-width:480px){
+  body{padding-top:56px}
+  #fish{top:clamp(74px,calc(50svh - 246px),154px)}
+  a[lang="ja"]{
+    top:calc(env(safe-area-inset-top,0px) + 12px)!important;
+    right:14px!important;
+    width:44px;height:44px;
+    box-sizing:border-box;
+    display:flex;align-items:center;justify-content:center;
+    font-size:14px!important;
+    z-index:10;
+    touch-action:manipulation;
+  }
+}
+
+/* Mobile English cover: keep Read in normal flow below the dialogue. */
+@media(max-width:768px){
+  #sections{top:0!important;margin-top:90px!important;transform:translateY(-30px)!important}
+}
 
 /* Mobile and tablet link underlines */
 @media (max-width: 768px){.brand-footer a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}}
