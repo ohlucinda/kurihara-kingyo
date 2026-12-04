@@ -1,20 +1,30 @@
 # 栗原金魚サイト 制作ルール
 
-## 立ち話ページの会話ブロック配置
+## 掲載内容
+- 掲載するのは物語作品のみ。
+- 独立した短い会話を連ねる「立ち話」シリーズは終了。新しい立ち話を作成・追加・翻訳・案内しない。
+- 表紙に現在掲載されている会話サンプルは、表紙固有の要素として維持する。明示的な依頼なしに削除・変更しない。
+- 英語トップページの会話サンプルも、トップページ固有の要素として維持する。立ち話シリーズとは扱わない。
 
-- 「花を買いました」は、現在うまく整っている配置を基準ページとして維持する。今後も変更しない。
-- それ以外の立ち話ページは、ページごとの実際の会話文の長さに応じて、会話ブロック全体を画面の横方向・縦方向の中央に配置する。
-- 会話ブロックの幅を固定しない。文字数や最長行に応じた自然な幅（max-content）を使い、そのブロック自体を画面中央に置く。
-- 左端をページ間で揃えるための固定幅、ダミー文、不可視の幅参照文、個別の横ずらしは使わない。
-- セリフは通常の短いやりとりを前提とする。長いセリフが右側へ伸びることは許容し、必要な場合は本文側で調整する。
-- 新しい立ち話ページを追加するときも、この中央配置を標準とする。
-- 日本語・英語のフォント指定はサイト共通ルールに従い、ページごとの追加指定をしない。
+## 表紙
+- 表紙のタイトル、金魚、会話サンプル、作品へのリンクなどの配置は、ユーザーが変更を決めるまで維持する。
+- 表紙の文言・画像・要素を変更するときは、ほかの要素の位置や余白が動かないようにする。
+- 表紙を変更する場合は、PCとスマートフォンの表示を別々に確認し、測定可能な寸法を実測する。
+- 見た目の印象だけで位置を決めない。共通の役割を持つ余白・位置・幅・高さは、共通の基準値で管理する。
+
+## 作品一覧
+- 現在の目次の書式・配置を維持する。
+- 新しい作品は既存項目と同じ構造で追加する。
+- 作品数やタイトルの追加を理由に、一覧全体の書式を無断で変更しない。
+
+## 作品本文
+- 現在公開されている作品本文の文章・段落・配置・文字サイズ・行間・ナビゲーションは、明示的な依頼なしに変更しない。
+- 新しい作品ページは既存の作品ページを基準に構造と寸法を合わせる。
+- 作品本文の追加・編集と、ページのレイアウト変更を混同しない。本文の内容を変更する依頼がない限り、文章に手を加えない。
+- 新しいページを公開する前に、PCとスマートフォンで本文の開始位置、行幅、段落間隔、上下余白、前後ナビゲーションを確認する。
 
 ## English version
-
-- The English version contains the English versions of the literary works only. Do not create or publish English versions of the Japanese 「立ち話」 pages.
-- Keep the existing dialogue/sample on the English top page. It serves a different purpose from the 「立ち話」 series and must not be removed or treated as one of those pages.
-- The English font is Adobe Caslon Pro, with Georgia and serif as fallbacks: `font-family: "adobe-caslon-pro", Georgia, serif;`.
-- The Japanese font is Hiragino Mincho ProN: `font-family: "Hiragino Mincho ProN";`.
-- These are the only two font families used on the site. Do not add page-specific font-family declarations or other fonts.
-- Keep the shared typography declarations consistent across every English page and future English works.
+- 英語版には物語作品のみを掲載する。日本語の立ち話ページを翻訳・公開しない。
+- 英語トップページの会話サンプルは、トップページ固有の要素として維持する。
+- 英語フォントは Adobe Caslon Pro（`adobe-caslon-pro`）、日本語フォントは Hiragino Mincho ProN（`Hiragino Mincho ProN`）のみを使用する。
+- フォールバックフォントや汎用フォントを追加しない。フォント指定は全サイト共通ルールに従い、ページごとの追加指定をしない。
