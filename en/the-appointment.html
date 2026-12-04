@@ -60,6 +60,21 @@ body>main{
   margin-left:auto;
   margin-right:auto;
 }
+
+
+/* Mobile reading layout: improve line width, density, and top spacing without changing desktop. */
+@media (max-width: 600px){
+  body>main{
+    width:calc(100% - 48px);
+    max-width:640px;
+    padding:0;
+    margin:64px auto 56px;
+    font-size:16px;
+    line-height:1.8;
+  }
+  body>main h1{margin-bottom:32px}
+  body>main article p{margin-bottom:.75em}
+}
 </style></head><body><header><a href="index.html">The Goldfish and the Keeper</a></header><main><h1>The Appointment</h1><article>
 <p>Kurihara Kingyo was trying to make a medical appointment.</p>
 <p>There was nothing wrong with him.</p>
