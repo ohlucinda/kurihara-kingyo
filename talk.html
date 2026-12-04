@@ -29,6 +29,21 @@ html[lang="ja"] :lang(ja),html[lang="en"] :lang(ja){font-family:"Hiragino Mincho
 @media(max-width:480px){.brand-footer{margin-bottom:0}}
 body{padding-bottom:clamp(32px,7vh,76px)}
 
+
+/* Consistent page-height and footer alignment */
+html{min-height:100%}
+body{
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+  box-sizing:border-box;
+}
+body>main{flex:1 0 auto}
+body>.brand-footer{margin-top:auto!important;margin-bottom:0!important}
+body>footer{margin-top:auto}
+body>footer .brand-footer{margin-top:40px!important;margin-bottom:0!important}
+
 </style></head><body><header><a href="index.html">栗原金魚</a></header><main><p><a href="hanawo-kaimashita.html">花を買いました</a></p>
 <p><a href="zabuton-wo-uragaesu.html">座布団を裏返す</a></p>
 <p><a href="bin-no-futa.html">瓶のふた</a></p>
