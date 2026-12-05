@@ -1,0 +1,83 @@
+/* Shared works-index layout. */
+html{min-height:100%}
+body{
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+  min-height:100svh;
+  box-sizing:border-box;
+  margin:0;
+  padding-bottom:clamp(32px,7vh,76px);
+  background:#fff8e7;
+  color:#333;
+  font-size:14px;
+}
+html[lang="ja"] body{font-family:"Hiragino Mincho ProN"}
+html[lang="en"] body{font-family:"adobe-caslon-pro"}
+html :lang(en){font-family:"adobe-caslon-pro"}
+html :lang(ja){font-family:"Hiragino Mincho ProN"}
+header{
+  padding:clamp(32px,7vh,76px) 24px 0;
+  text-align:center;
+  font-size:30px;
+  line-height:1.2;
+  letter-spacing:.2em;
+  transform:translateY(3px);
+}
+header a{
+  display:inline-block;
+  color:inherit;
+  text-decoration:none;
+  transition:color .18s ease,transform .18s ease;
+}
+a{color:inherit;text-decoration:none;transition:color .18s ease,transform .18s ease}
+a:hover{color:#E2D9B2}
+header a:hover{color:#E2D9B2;transform:translateY(3px)}
+a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
+main{
+  flex:1 0 auto;
+  width:100%;
+  box-sizing:border-box;
+  margin:var(--section-gap) auto 80px;
+  text-align:center;
+}
+body{--section-gap:clamp(36px,6vh,65px)}
+h1{
+  margin:0 0 var(--section-gap);
+  font-size:24px;
+  font-weight:400;
+  line-height:1.2;
+}
+main p{margin:0 0 16px;line-height:1.2}
+main p a{
+  display:inline-block;
+  font-size:20px;
+  letter-spacing:.12em;
+  text-decoration:none;
+  transition:color .18s ease,transform .18s ease;
+}
+main p a:hover{color:#E2D9B2;transform:translateY(3px)}
+.brand-footer{
+  display:flex;
+  justify-content:center;
+  margin:40px 0 0;
+  transform:translateY(-2px);
+  text-align:center;
+}
+.brand-footer a.brand-link{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
+  color:inherit;
+  text-decoration:none;
+  transition:color .18s ease,transform .18s ease;
+}
+.brand-footer .brand-name{font-size:16px;line-height:1.4;letter-spacing:.06em}
+.brand-footer .brand-url{font-size:14px;line-height:1.4}
+.brand-footer a.brand-link:hover{color:#E2D9B2;transform:translateY(3px)}
+@media(max-width:480px){
+  header{font-size:26px}
+  h1{font-size:22px}
+  .brand-footer a,main p a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+}
