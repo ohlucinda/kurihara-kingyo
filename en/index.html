@@ -112,9 +112,14 @@ a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
     left:50%;
     width:105px;
     transform:translateX(-50%);
-    animation:none;
+    animation:mobile-swim 14s linear infinite;
   }
-  #fish svg,#fish #tail{animation:none}
+  #fish svg{animation:bob 2s ease-in-out infinite}
+  #fish #tail{animation:wag .6s ease-in-out infinite alternate}
+  @keyframes mobile-swim{
+    from{transform:translateX(calc(-50% - 70vw))}
+    to{transform:translateX(calc(-50% + 70vw))}
+  }
   #sections a,#bookshelf-link a,.brand-footer a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
   #sections{top:0;transform:none;margin-top:48px}
   #sections a,#bookshelf-link a{padding:8px 12px}
@@ -155,8 +160,15 @@ a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
   transform:none;
 }
 @media(max-width:768px){
-  #cover-links{gap:80px;margin-top:48px}
-  .brand-footer{margin:160px 0 0!important}
+  #cover-links{
+    flex:1 0 auto;
+    justify-content:space-between;
+    gap:0;
+    margin-top:48px;
+    padding:0 0 72px;
+    box-sizing:border-box;
+  }
+  .brand-footer{margin:auto 0 0!important}
   #cover-links #sections a,
   #cover-links #bookshelf-link a{
     display:flex;
