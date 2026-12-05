@@ -155,8 +155,15 @@ a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
   transform:none;
 }
 @media(max-width:768px){
-  #cover-links{gap:80px;margin-top:48px}
-  .brand-footer{margin:160px 0 0!important}
+  #cover-links{
+    flex:1 0 auto;
+    justify-content:space-between;
+    gap:0;
+    margin-top:48px;
+    padding:0 0 72px;
+    box-sizing:border-box;
+  }
+  .brand-footer{margin:auto 0 0!important}
   #cover-links #sections a,
   #cover-links #bookshelf-link a{
     display:flex;
