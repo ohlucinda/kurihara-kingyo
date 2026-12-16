@@ -75,6 +75,7 @@ article p{margin:0 0 1em}
 .brand-footer a.brand-link:hover{color:#E2D9B2;transform:translateY(3px)}
 @media(max-width:600px){
   header a.back-to-contents{font-size:12px;text-decoration:none}
+  html[lang="en"] header a.back-to-contents{top:12px;line-height:1.4}
   html[lang="ja"] header a.back-to-contents{top:17px}
   main{
     width:calc(100% - 48px);
