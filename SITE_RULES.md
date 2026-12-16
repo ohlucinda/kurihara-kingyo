@@ -34,6 +34,6 @@
 
 
 ## フッターURL
-- `ohlucinda.com` は英語表記として、全ページで要素に `lang="en"` を指定する。
+- `© OHLUCINDA` と `ohlucinda.com` は英語表記として、両方の要素に `lang="en"` を指定する。
 - フォントは Adobe Caslon Pro（`adobe-caslon-pro`）を適用する。日本語ページ内でも日本語フォントを継承させない。
 - 文字サイズは `14px`、行の高さは `1.4` とし、日本語版・英語版で統一する。
