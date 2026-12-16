@@ -89,7 +89,7 @@ main p a:hover{color:#E2D9B2;transform:translateY(3px)}
 .brand-footer a.brand-link:hover{color:#E2D9B2;transform:translateY(3px)}
 @media(max-width:480px){
   .back-to-cover{font-size:12px;text-decoration:none}
-  html[lang="en"] .back-to-cover{top:12px;line-height:1.4}
+  html[lang="en"] .back-to-cover{top:16px;line-height:1.4}
   html[lang="ja"] .back-to-cover{top:17px}
   header{font-size:26px}
   h1{font-size:22px}
