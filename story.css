@@ -54,6 +54,7 @@ h1{
   letter-spacing:.2em;
 }
 article p{margin:0 0 1em}
+main > footer{margin-top:48px}
 .brand-footer{
   display:flex;
   justify-content:center;
@@ -86,6 +87,7 @@ article p{margin:0 0 1em}
     line-height:1.8;
   }
   main h1{margin-bottom:32px}
+  main > footer{margin-top:0}
   main article p{margin-bottom:.75em}
   .brand-footer{margin-bottom:0}
   .brand-footer a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
